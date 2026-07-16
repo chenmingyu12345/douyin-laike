@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+scikit-learn
+faiss-cpu
+fastapi
+uvicorn
+python-dotenv
+pypdf
+requests
